@@ -1,0 +1,8 @@
+This compiler compile nothing to nothing binary
+Generate nothing. Work only on Linux because im lazy to port it on W*ndows
+
+AI generated shitpost:
+#### **Behavior:**  
+1. **Input Agnosticism**: Accepts any input (source code, random text, binary files) without parsing or validation.  
+2. **No Output Generation**: Either produces an empty file, returns instantly with no output, or emits a mock executable that does nothing (e.g., a zero-byte binary or a program that exits immediately).  
+3. **"Success" Guaranteed**: Always reports a successful compilation, regardless of input errors.  
